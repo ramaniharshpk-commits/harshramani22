@@ -1,0 +1,425 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Power Gym</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- FONT AWESOME -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, sans-serif;
+        }
+
+        body {
+            background-color: #111;
+            color: white;
+        }
+
+        /* Navbar */
+        nav {
+            background: #1a1a1a;
+            padding: 15px 50px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            position: fixed;
+            width: 100%;
+            top: 0;
+        }
+
+        .logo {
+            color: white;
+            font-size: 24px;
+            font-weight: bold;
+        }
+
+        nav ul {
+            list-style: none;
+            display: flex;
+            gap: 25px;
+        }
+
+        nav ul li a {
+            color: white;
+            text-decoration: none;
+            font-weight: bold;
+            transition: 0.3s;
+        }
+
+        nav ul li a:hover {
+            color: red;
+        }
+
+        /* Hero Section with Background Image */
+        .hero {
+            height: 100vh;
+            background:
+                linear-gradient(rgba(0, 0, 0, 0.7), rgba(0, 0, 0, 0.7)),
+                url('https://images.unsplash.com/photo-1599058917765-a780eda07a3e?q=80&w=1600&auto=format&fit=crop') no-repeat center center/cover;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            padding: 20px;
+        }
+
+        .hero h1 {
+            font-size: 50px;
+            margin-bottom: 20px;
+        }
+
+        .hero p {
+            font-size: 20px;
+            margin-bottom: 30px;
+        }
+
+        .btn {
+            background: red;
+            padding: 12px 25px;
+            text-decoration: none;
+            color: white;
+            border-radius: 5px;
+            font-weight: bold;
+            transition: 0.3s;
+        }
+
+        .btn2 {
+            background: red;
+            padding: 12px;
+            text-decoration: none;
+            color: white;
+            margin: 20px;
+            border-radius: 5px;
+            font-weight: bold;
+            transition: 0.3s;
+        }
+
+        .btn:hover {
+            background: darkred;
+        }
+
+        section {
+            padding: 80px 20px;
+            text-align: center;
+        }
+
+        h2 {
+            color: white;
+            margin-bottom: 30px;
+        }
+
+        .cards {
+            display: flex;
+            justify-content: center;
+            gap: 25px;
+            flex-wrap: wrap;
+        }
+
+        .card {
+            background: #1a1a1a;
+            padding: 25px;
+            width: 250px;
+            border-radius: 10px;
+            transition: 0.3s;
+        }
+
+        .card:hover {
+            transform: scale(1.05);
+            border: 2px solid white;
+        }
+
+        footer {
+            background: #000;
+            padding: 20px;
+            text-align: center;
+        }
+
+        /* Fix spacing because navbar is fixed */
+
+
+        .hero {
+            position: relative;
+            height: 100vh;
+            overflow: hidden;
+            margin-top: 60px;
+        }
+
+        /* Background Image */
+        .hero::before {
+            content: "";
+            position: absolute;
+            width: 100%;
+            height: 100%;
+            background:
+                linear-gradient(rgba(0, 0, 0, 0.7), rgba(0, 0, 0, 0.7)),
+                url("https://images.unsplash.com/photo-1581009146145-b5ef050c2e1e?q=80&w=1600&auto=format&fit=crop") no-repeat center center/cover;
+            z-index: -2;
+        }
+
+        /* SLIDER CONTAINER */
+        .slider {
+            position: relative;
+            width: 100%;
+            height: 100%;
+        }
+
+        /* SLIDES */
+        .slide {
+            position: absolute;
+            width: 100%;
+            height: 100%;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            flex-direction: column;
+            text-align: center;
+            color: white;
+            opacity: 0;
+            animation: fade 15s infinite;
+        }
+
+        /* Slide Delays */
+        .slide:nth-child(1) {
+            animation-delay: 0s;
+        }
+
+        .slide:nth-child(2) {
+            animation-delay: 5s;
+        }
+
+        .slide:nth-child(3) {
+            animation-delay: 10s;
+        }
+
+        /* Fade Animation */
+        @keyframes fade {
+            0% {
+                opacity: 0;
+            }
+
+            5% {
+                opacity: 1;
+            }
+
+            30% {
+                opacity: 1;
+            }
+
+            35% {
+                opacity: 0;
+            }
+
+            100% {
+                opacity: 0;
+            }
+        }
+
+        /* VIDEO INSIDE SLIDE */
+        .slide video {
+            position: absolute;
+            width: 120%;
+            height: 120%;
+            object-fit: cover;
+            z-index: -1;
+        }
+
+        /* TEXT */
+        .slide h1 {
+            font-size: 55px;
+            margin-bottom: 15px;
+        }
+
+        .slide p {
+            font-size: 20px;
+            margin-bottom: 20px;
+        }
+
+        /* BUTTON */
+        .btn {
+            background: red;
+            padding: 12px 30px;
+            text-decoration: none;
+            color: white;
+            font-weight: bold;
+            border-radius: 5px;
+            transition: 0.3s;
+        }
+
+        .btn:hover {
+            background: darkred;
+        }
+
+
+        /* RESPONSIVE */
+        @media(max-width:768px) {
+            .slide h1 {
+                font-size: 32px;
+            }
+
+            .slide p {
+                font-size: 16px;
+            }
+        }
+
+        @media(max-width:768px) {
+            nav {
+                flex-direction: column;
+                gap: 10px;
+            }
+
+            nav ul {
+                flex-wrap: wrap;
+                justify-content: center;
+            }
+
+            .hero h1 {
+                font-size: 35px;
+            }
+        }
+
+        /* RESPONSIVE */
+        @media(max-width:768px) {
+            .hero h1 {
+                font-size: 32px;
+            }
+
+            nav {
+                flex-direction: column;
+            }
+        }
+
+        .footer-social {
+            margin-bottom: 15px;
+            margin-top: 20px;
+        }
+
+        .footer-social a {
+            color: white;
+            margin: 0 10px;
+            font-size: 20px;
+            transition: 0.3s;
+        }
+
+        .footer-social2 a {
+            color: white;
+            margin: 0 10px;
+            font-size: 20px;
+            transition: 0.3s;
+        }
+
+        .footer-social a:hover {
+            color: red;
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Navbar -->
+    <nav>
+        <div class="logo">🔥 POWER GYM</div>
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="membership.html">Membership</a></li>
+            <li><a href="contact.html">Contact</a></li>
+            <li><a href="join.html">Join Now</a></li>
+            <li><a href="book2.html">Book a Class</a></li>
+        </ul>
+        <div class="footer-social2">
+            <a href="https://www.facebook.com/profile.php?id=100082647120492"><i class="fab fa-facebook-f"></i></a>
+            <a href="https://www.instagram.com/harshkumarramani/"><i class="fab fa-instagram"></i></a>
+            <a href="https://www.youtube.com/@WebCubastixTwist"><i class="fab fa-youtube"></i></a>
+        </div>
+    </nav>
+
+    <!-- Hero -->
+    <section class="hero">
+        <div class="slider">
+
+            <!-- SLIDE 1 -->
+            <div class="slide">
+                <video autoplay muted loop>
+                    <source src="loop gym.png.mp4" type="video/mp4">
+                </video>
+                <h1>Build Your Dream Body</h1>
+                <p>Train Hard. Stay Strong.</p>
+                <a href="viewpro.html" class="btn">View Programs</a>
+            </div>
+
+            <!-- SLIDE 2 -->
+            <div class="slide">
+                <video autoplay muted loop>
+                    <source src="gym2.mp4" type="video/mp4">
+                </video>
+                <h1>No Pain No Gain</h1>
+                <p>Push Your Limits Everyday</p>
+                <a href="viewpro.html" class="btn">View Programs</a>
+            </div>
+
+            <!-- SLIDE 3 -->
+            <div class="slide">
+                <video autoplay muted loop>
+                    <source src="gym3.mp4" type="video/mp4">
+                </video>
+                <h1>Professional Trainers</h1>
+                <p>Your Fitness Journey Starts Here</p>
+                <a href="viewpro.html" class="btn">View Programs</a>
+            </div>
+        </div>
+
+    </section>
+
+    <!-- About -->
+    <section>
+        <h2>About Us</h2>
+        <p>We provide world-class equipment and expert trainers to help you achieve your fitness goals.</p>
+    </section>
+
+    <!-- Membership -->
+    <section>
+        <h2>Membership Plans</h2>
+        <div class="cards">
+            <div class="card">
+                <h3>Basic</h3>
+                <p>20k / week</p>
+            </div>
+            <div class="card">
+                <h3>Standard</h3>
+                <p>35k / month</p>
+            </div>
+            <div class="card">
+                <h3>Premium</h3>
+                <p>50k / year</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact -->
+    <section>
+        <h2>Contact Us</h2>
+        <p>📞 +92 333 873 4530</p>
+        <p>📍 bukera road, Tandoallahyar</p>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        © 2026 Power Gym | All Rights Reserved
+
+        <div class="footer-social">
+            <a href="https://www.facebook.com/profile.php?id=100082647120492"><i class="fab fa-facebook-f"></i></a>
+            <a href="https://www.instagram.com/harshkumarramani/"><i class="fab fa-instagram"></i></a>
+            <a href="#"><i class="fab fa-twitter"></i></a>
+            <a href="https://www.youtube.com/@WebCubastixTwist"><i class="fab fa-youtube"></i></a>
+        </div>
+    </footer>
+
+</body>
+
+</html>

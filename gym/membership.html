@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Power Gym - Membership</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, sans-serif;
+        }
+
+        body {
+            color: white;
+            background:
+                linear-gradient(rgba(0, 0, 0, 0.8), rgba(0, 0, 0, 0.8)),
+                url('https://images.unsplash.com/photo-1581009137042-c552e485697a?q=80&w=1600&auto=format&fit=crop') no-repeat center center/cover;
+            min-height: 100vh;
+        }
+
+        /* Navbar */
+        nav {
+            background: rgba(0, 0, 0, 0.8);
+            padding: 15px 50px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo {
+            color: white;
+            font-size: 24px;
+            font-weight: bold;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            font-weight: bold;
+            transition: 0.3s;
+        }
+
+        nav a:hover {
+            color: red;
+        }
+
+        /* Header */
+        .header {
+            text-align: center;
+            padding: 60px 20px 30px;
+        }
+
+        .header h1 {
+            font-size: 40px;
+            color: white;
+            margin-bottom: 10px;
+        }
+
+        .header p {
+            font-size: 18px;
+            color: #ddd;
+        }
+
+        /* Plans */
+        .plans {
+            display: flex;
+            justify-content: center;
+            gap: 30px;
+            flex-wrap: wrap;
+            padding: 40px 20px 80px;
+        }
+
+        .card {
+            background: rgba(26, 26, 26, 0.95);
+            width: 280px;
+            padding: 30px;
+            border-radius: 12px;
+            text-align: center;
+            transition: 0.3s;
+        }
+
+        .card:hover {
+            transform: scale(1.05);
+            border: 2px solid white;
+        }
+
+        .card h2 {
+            margin-bottom: 15px;
+        }
+
+        .price {
+            font-size: 28px;
+            color: red;
+            margin: 15px 0;
+        }
+
+        ul {
+            list-style: none;
+            margin: 20px 0;
+        }
+
+        ul li {
+            margin: 10px 0;
+            color: #ddd;
+        }
+
+        .btn {
+            display: inline-block;
+            background: red;
+            padding: 10px 20px;
+            color: white;
+            text-decoration: none;
+            border-radius: 5px;
+            font-weight: bold;
+            transition: 0.3s;
+        }
+
+        .btn:hover {
+            background: darkred;
+        }
+
+        footer {
+            background: rgba(0, 0, 0, 0.9);
+            padding: 20px;
+            text-align: center;
+        }
+
+        @media(max-width:768px) {
+            .header h1 {
+                font-size: 28px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Navbar -->
+    <nav>
+        <div class="logo">🔥 POWER GYM</div>
+        <a href="index.html">← Back to Home</a>
+    </nav>
+
+    <!-- Header -->
+    <div class="header">
+        <h1>Choose Your Membership</h1>
+        <p>Select a plan that matches your fitness goals</p>
+    </div>
+
+    <!-- Plans -->
+    <div class="plans">
+
+        <div class="card">
+            <h2>Basic</h2>
+            <div class="price">20k / week</div>
+            <ul>
+                <li>Gym Access</li>
+                <li>Locker Room</li>
+                <li>Free WiFi</li>
+                <li>6 Days / Week</li>
+            </ul>
+            <a href="#" class="btn">Join Now</a>
+        </div>
+
+        <div class="card">
+            <h2>Standard</h2>
+            <div class="price">35k / Month</div>
+            <ul>
+                <li>All Basic Features</li>
+                <li>Personal Trainer</li>
+                <li>Diet Plan</li>
+                <li>Group Classes</li>
+            </ul>
+            <a href="#" class="btn">Join Now</a>
+        </div>
+
+        <div class="card">
+            <h2>Premium</h2>
+            <div class="price">50k / year</div>
+            <ul>
+                <li>All Standard Features</li>
+                <li>24/7 Access</li>
+                <li>Personal Trainer</li>
+                <li>VIP Support</li>
+            </ul>
+            <a href="#" class="btn">Join Now</a>
+        </div>
+
+    </div>
+
+    <!-- Footer -->
+    <footer>
+        © 2026 Power Gym | All Rights Reserved
+    </footer>
+
+</body>
+
+</html>

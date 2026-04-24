@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Gym Programs</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, sans-serif;
+        }
+
+        body {
+            background: #111;
+            color: white;
+        }
+
+        .programs-section {
+            padding: 100px 10%;
+            background: linear-gradient(rgba(0, 0, 0, 0.85), rgba(0, 0, 0, 0.85)),
+                url('https://images.unsplash.com/photo-1571902943202-507ec2618e8f') no-repeat center/cover;
+            background-attachment: fixed;
+            text-align: center;
+        }
+
+        .programs-section h1 {
+            font-size: 50px;
+            color: wheat;
+            margin-bottom: 20px;
+        }
+
+        .programs-section p {
+            max-width: 700px;
+            margin: 0 auto 60px auto;
+            font-size: 18px;
+            color: #ccc;
+        }
+
+        .program-container {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 40px;
+        }
+
+        .program-card {
+            background: #333;
+            padding: 40px;
+            border-radius: 10px;
+            transition: 0.4s;
+            text-align: left;
+        }
+
+        .program-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 0 25px white;
+        }
+
+        .program-card h2 {
+            color: white;
+            margin-bottom: 15px;
+            font-size: 24px;
+        }
+
+        .program-card p {
+            font-size: 16px;
+            color: #ddd;
+            margin-bottom: 20px;
+        }
+
+        .program-card ul {
+            list-style: none;
+        }
+
+        .program-card ul li {
+            margin: 8px 0;
+        }
+
+        .program-card button {
+            margin-top: 20px;
+            padding: 10px 20px;
+            background: red;
+            border: none;
+            color: white;
+            cursor: pointer;
+            border-radius: 5px;
+            transition: 0.3s;
+        }
+
+        .program-card button:hover {
+            background: white;
+            color: red;
+        }
+
+        @media(max-width:768px) {
+            .programs-section h1 {
+                font-size: 35px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <section class="programs-section">
+
+        <h1>Our Training Programs</h1>
+        <p>Choose from our professionally designed fitness programs that help you build strength, lose weight, and
+            achieve your dream physique.</p>
+
+        <div class="program-container">
+
+            <div class="program-card">
+                <h2>Weight Training</h2>
+                <p>Build muscle mass and increase strength with professional weight lifting routines.</p>
+                <ul>
+                    <li>✔ Free Weights</li>
+                    <li>✔ Machine Training</li>
+                    <li>✔ Strength Plans</li>
+                </ul>
+                <button>Join Now</button>
+            </div>
+
+            <div class="program-card">
+                <h2>Cardio Fitness</h2>
+                <p>Improve heart health and burn calories with high-energy cardio sessions.</p>
+                <ul>
+                    <li>✔ Treadmill</li>
+                    <li>✔ Cycling</li>
+                    <li>✔ HIIT</li>
+                </ul>
+                <button>Join Now</button>
+            </div>
+
+            <div class="program-card">
+                <h2>Personal Training</h2>
+                <p>One-on-one guidance from certified trainers to reach goals faster.</p>
+                <ul>
+                    <li>✔ Customized Plan</li>
+                    <li>✔ Diet Guide</li>
+                    <li>✔ Weekly Tracking</li>
+                </ul>
+                <button>Join Now</button>
+            </div>
+
+            <div class="program-card">
+                <h2>Bodybuilding</h2>
+                <p>Advanced muscle-building techniques for serious athletes.</p>
+                <ul>
+                    <li>✔ Bulk Training</li>
+                    <li>✔ Cutting Phase</li>
+                    <li>✔ Competition Prep</li>
+                </ul>
+                <button>Join Now</button>
+            </div>
+
+            <div class="program-card">
+                <h2>CrossFit</h2>
+                <p>High-intensity functional training to boost endurance and strength.</p>
+                <ul>
+                    <li>✔ Group Sessions</li>
+                    <li>✔ Strength Circuits</li>
+                    <li>✔ Core Workouts</li>
+                </ul>
+                <button>Join Now</button>
+            </div>
+
+            <div class="program-card">
+                <h2>Yoga & Flexibility</h2>
+                <p>Improve flexibility, balance, and mental focus with guided sessions.</p>
+                <ul>
+                    <li>✔ Stretching</li>
+                    <li>✔ Meditation</li>
+                    <li>✔ Recovery Sessions</li>
+                </ul>
+                <button>Join Now</button>
+            </div>
+
+        </div>
+
+    </section>
+
+</body>
+
+</html>

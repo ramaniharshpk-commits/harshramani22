@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Power Gym - Book a Class</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, sans-serif;
+        }
+
+        body {
+            color: white;
+            background:
+                linear-gradient(rgba(0, 0, 0, 0.85), rgba(0, 0, 0, 0.85)),
+                url('https://images.unsplash.com/photo-1599058917765-a780eda07a3e?q=80&w=1600&auto=format&fit=crop') no-repeat center center/cover;
+            min-height: 100vh;
+        }
+
+        /* Navbar */
+        nav {
+            background: rgba(0, 0, 0, 0.8);
+            padding: 15px 50px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo {
+            color: white;
+            font-size: 24px;
+            font-weight: bold;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            font-weight: bold;
+            transition: 0.3s;
+        }
+
+        nav a:hover {
+            color: red;
+        }
+
+        /* Booking Form Section */
+        .booking-container {
+            max-width: 700px;
+            margin: 80px auto;
+            padding: 40px;
+            background: rgba(26, 26, 26, 0.95);
+            border-radius: 12px;
+            text-align: center;
+        }
+
+        .booking-container h1 {
+            color: white;
+            font-size: 38px;
+            margin-bottom: 20px;
+        }
+
+        .booking-container p {
+            font-size: 18px;
+            color: #ddd;
+            margin-bottom: 20px;
+        }
+
+        .booking-form {
+            display: flex;
+            flex-direction: column;
+            gap: 15px;
+            margin-top: 20px;
+        }
+
+        .booking-form input,
+        .booking-form select,
+        .booking-form textarea {
+            padding: 12px;
+            border-radius: 5px;
+            border: none;
+            font-size: 16px;
+        }
+
+        .booking-form textarea {
+            height: 100px;
+            resize: none;
+        }
+
+        .booking-form button {
+            background: red;
+            color: white;
+            padding: 12px;
+            border: none;
+            font-weight: bold;
+            border-radius: 5px;
+            cursor: pointer;
+            transition: 0.3s;
+        }
+
+        .booking-form button:hover {
+            background: darkred;
+        }
+
+        footer {
+            background: rgba(0, 0, 0, 0.9);
+            padding: 20px;
+            text-align: center;
+            margin-top: 50px;
+        }
+
+        @media(max-width:768px) {
+            .booking-container {
+                margin: 40px 20px;
+                padding: 25px;
+            }
+
+            .booking-container h1 {
+                font-size: 28px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Navbar -->
+    <nav>
+        <div class="logo">🔥 POWER GYM</div>
+        <a href="index.html">← Back to Home</a>
+    </nav>
+
+    <!-- Booking Section -->
+    <div class="booking-container">
+        <h1>Book a Class</h1>
+        <p>Reserve your spot in your favorite class today!</p>
+
+        <form class="booking-form">
+            <input type="text" placeholder="Your Name" required>
+            <input type="email" placeholder="Your Email" required>
+            <input type="tel" placeholder="Phone Number" required>
+
+            <select required>
+                <option value="">Select Class</option>
+                <option value="yoga">Yoga</option>
+                <option value="cardio">Cardio</option>
+                <option value="weight-training">Weight Training</option>
+                <option value="crossfit">CrossFit</option>
+            </select>
+
+            <input type="date" required>
+            <textarea placeholder="Additional Notes"></textarea>
+
+            <a href="book2.html"><button>Book Now</button></a>
+        </form>
+    </div>
+
+    <!-- Footer -->
+    <footer>
+        © 2026 Power Gym | create by <span>H A R S H</span>
+    </footer>
+
+</body>
+
+</html>
